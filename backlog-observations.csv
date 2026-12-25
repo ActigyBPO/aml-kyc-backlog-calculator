@@ -1,0 +1,14 @@
+institution,observation_period,unit,qualifier,reference_count,scope,publisher,publication_year,source_url
+Ocean Bank,end 2006,alert,gt,100000,Monitoring alerts before remediation,FinCEN,2011,https://www.fincen.gov/system/files/shared/08222011_OceanBank_ASSESSMENT.pdf#page=5
+Santander UK,2012-12,alert,reported,6464,Medium risk alerts only,FCA,2022,https://www.fca.org.uk/publication/final-notices/santander-uk-plc-2022.pdf#page=30
+ADM Investor Services International,2016-03,case,reported,3500,KYC reviews open at the internal audit,FCA,2023,https://www.fca.org.uk/publication/final-notices/adm-investor-services-international-limited-2023.pdf#page=22
+Block / Cash App,2018,alert,approx,18000,Monitoring alert inventory,NYDFS,2025,https://www.dfs.ny.gov/system/files/documents/2025/04/ea20250410-block.pdf#page=6
+TD Bank,2018,alert,gt,70000,Detection alerts excluding subpoena items,FinCEN,2024,https://www.fincen.gov/system/files/enforcement_action/2024-10-10/FinCEN-TD-Bank-Consent-Order-508FINAL.pdf#page=12
+Block / Cash App,2019-11,alert,gt,50000,Alerts when new investigations were delayed,US DOJ,2026,https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act
+Block / Cash App,by 2020,alert,gt,169000,Monitoring alert inventory,NYDFS,2025,https://www.dfs.ny.gov/system/files/documents/2025/04/ea20250410-block.pdf#page=6
+Block / Cash App,end 2021 Q2,alert,gt,250000,Includes separate Unacceptable Use Program queue,US DOJ,2026,https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act
+Coinbase,end 2021,alert,gt,100000,Unreviewed monitoring alerts,NYDFS,2023,https://www.dfs.ny.gov/system/files/documents/2023/01/ea20230104_coinbase.pdf#page=5
+Coinbase,end 2021,customer,gt,14000,Customers awaiting enhanced due diligence,NYDFS,2023,https://www.dfs.ny.gov/system/files/documents/2023/01/ea20230104_coinbase.pdf#page=5
+USAA Federal Savings Bank,end 2021,alert,approx,90000,Unreviewed alerts,FinCEN,2022,https://www.fincen.gov/system/files/enforcement_action/2023-04-05/USAA_Consent_Order_Final_508_2.pdf#page=7
+USAA Federal Savings Bank,end 2021,case,reported,6900,Unreviewed cases,FinCEN,2022,https://www.fincen.gov/system/files/enforcement_action/2023-04-05/USAA_Consent_Order_Final_508_2.pdf#page=7
+Shinhan Bank America,unspecified,alert,gt,10000,Alert events grouped into preliminary cases,FinCEN,2023,https://www.fincen.gov/system/files/enforcement_action/2023-09-29/SHBA_9-28_FINAL_508.pdf#page=12

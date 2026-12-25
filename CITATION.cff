@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: Please cite this release and the original data sources listed in the README.
+title: Actigy BPO AML and KYC backlog calculator
+type: software
+authors:
+- name: Actigy BPO
+  website: https://actigy.com/
+version: 1.0.0
+date-released: '2026-12-25'
+repository-code: https://github.com/ActigyBPO/aml-kyc-backlog-calculator
+url: https://actigy.com/resources/aml-alert-backlog-tracker/
+abstract: Actigy BPO calculator for reconciling AML alert queues and sizing a backlog reduction plan. Includes 13 historical
+  observations across eight institutions, with source links, dates and count qualifiers.
+keywords:
+- aml
+- kyc
+- transaction-monitoring
+- capacity-planning
+- dataset
